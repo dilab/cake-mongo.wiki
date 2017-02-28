@@ -3,6 +3,13 @@
 ## Install via Homebrew
 -> https://docs.mongodb.com/master/tutorial/install-mongodb-on-os-x/#install-mongodb-community-edition-with-homebrew
 
+## Run Server
+
++ Create a folder for db: ```mkdir ~/Desk/db```
++ Run MongoDB server: ``` mongod --dbpath ~/Desk/db```
++ Access MongoDB sell: ```mongodb```
+
+
 ## Commands
 If you have installed mongodb through `homebrew` then you can simply start mongodb through
 
