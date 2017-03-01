@@ -6,8 +6,8 @@
 ## Run Server
 
 + Create a folder for db: ```mkdir ~/Desk/db```
-+ Run MongoDB server: ``` mongod --dbpath ~/Desk/db```
-+ Access MongoDB sell: ```mongodb```
++ Run MongoDB server: ``` mongod --dbpath ~/Desktop/db```
++ Access MongoDB sell: ```mongo```
 
 
 ## Commands
