@@ -1,0 +1,1 @@
+As a high-level abstraction for the driver, this library requires that [the mongodb extension](http://php.net/manual/en/mongodb.installation.php) be installed:
